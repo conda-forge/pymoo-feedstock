@@ -1,5 +1,5 @@
 {% set name = "pymoo" %}
-{% set version = "0.6.2" %}
+{% set version = "0.6.2.1" %}
 
 
 package:
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pymoo-{{ version }}.tar.gz
-  sha256: 6f497c00d7cf7598d176a5cd244b4cc66661811a6e81a715a83e2cd545fefe7d
+  sha256: a964623bd94941d2f3617240a62509157f0d8e59078bb07810ac8289643f4634
 
 build:
-  number: 1
+  number: 0
 
   skip: true  # [py2k]
   script: {{ PYTHON }} -m pip install . -vv
